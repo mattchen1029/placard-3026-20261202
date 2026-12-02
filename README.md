@@ -8,7 +8,7 @@ One deadpan sentence of museum copy: a year-3026 wall card explaining an ordinar
 
 The program writes a single sentence to `/output/entry.txt`:
 
-> The toaster browned bread by lowering each slice into a heated slot, then announced the task complete by throwing the slice back up with a spring.
+> The 2026 toaster browned bread by lowering each slice into a heated slot, then announced the task complete by throwing the slice back up with a spring.
 
 ## Run it
 
