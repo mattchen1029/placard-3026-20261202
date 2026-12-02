@@ -12,7 +12,7 @@ MAX_CHARS = 280
 OUTPUT_NAME = "entry.txt"
 DEFAULT_OUTPUT_DIR = "/output"
 
-ENTRY = "The toaster browned bread by lowering each slice into a heated slot, then announced the task complete by throwing the slice back up with a spring."
+ENTRY = "The 2026 toaster browned bread by lowering each slice into a heated slot, then announced the task complete by throwing the slice back up with a spring."
 
 
 def build_line():
